@@ -1,0 +1,25 @@
+chnk_size: 1000
+  max_workers: 10
+  enable_parallel: true
+
+# API Settings
+api:
+  timeout: 30
+  max_retries: 3
+  rate_limit: 100  # requests per second
+
+# Database Settings
+database:
+  connection_pool_size: 5
+  query_timeout: 60
+
+# Logging Settings
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/enterprise_data_test.log"
+
+# Report Settings
+reports:
+  output_dir: "reports/generated"
+  format: "csv"  # csv, json, excel
